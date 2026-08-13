@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mood Pointer</title>
+    <meta
+      name="description"
+      content="FT–015. The cursor itself is the character. Six moods. No pet."
+    />
+    <meta name="author" content="Ahmad Bukhari" />
+    <meta property="og:title" content="Mood Pointer" />
+    <meta
+      property="og:description"
+      content="The operating system sold you a triangle. We gave it feelings."
+    />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Outfit:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <canvas id="mood-layer" aria-hidden="true"></canvas>
+    <div class="grid" aria-hidden="true"></div>
+    <div class="scanlines" aria-hidden="true"></div>
+
+    <main class="panel">
+      <header class="titlebar">
+        <span class="traffic" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="win">POINTER.SYS</span>
+        <span class="accession">FT–015</span>
+      </header>
+      <div class="body">
+        <p class="path">System Preferences → Mouse → Mood</p>
+        <h1>Mood Pointer</h1>
+        <p class="manifesto">
+          The operating system sold you a triangle. We gave it a nervous system.
+          There is no pet — that is Cursorling. Here the cursor
+          <em>is</em> the character. It jitters when you type too fast, drips
+          when you abandon it, and goes feral if you thrash the desk.
+        </p>
+        <section class="scratch" aria-label="Typing playground">
+          <div class="scratch-bar">
+            <span>scratch.txt</span>
+            <span class="hint">type here — the pointer is sampling your pulse</span>
+          </div>
+          <div id="scratch" contenteditable="true" role="textbox" spellcheck="false">
+            The hardware triangle is listening. Type like a person with a deadline.
+            Then stop. Wait four seconds. Move again. Share a mood with ?mood=feral.
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <aside class="hud" id="hud">
+      <header class="hud-bar">
+        <span>MOOD</span>
+        <span id="src">AUTO</span>
+      </header>
+      <p class="hud-kicker">Control Panel / Pointer</p>
+      <div class="moods" role="radiogroup" aria-label="Pointer mood">
+        <button type="button" role="radio" data-mood="auto" aria-checked="true">
+          <i class="swatch auto"></i>auto
+        </button>
+        <button type="button" role="radio" data-mood="anxious" aria-checked="false">
+          <i class="swatch anxious"></i>anxious
+        </button>
+        <button type="button" role="radio" data-mood="tender" aria-checked="false">
+          <i class="swatch tender"></i>tender
+        </button>
+        <button type="button" role="radio" data-mood="nocturnal" aria-checked="false">
+          <i class="swatch nocturnal"></i>nocturnal
+        </button>
+        <button type="button" role="radio" data-mood="feral" aria-checked="false">
+          <i class="swatch feral"></i>feral
+        </button>
+        <button type="button" role="radio" data-mood="corporate" aria-checked="false">
+          <i class="swatch corporate"></i>corporate
+        </button>
+        <button type="button" role="radio" data-mood="rainy" aria-checked="false">
+          <i class="swatch rainy"></i>rainy
+        </button>
+      </div>
+      <dl class="meters">
+        <div><dt>now</dt><dd id="resolved">CORPORATE</dd></div>
+        <div><dt>keys</dt><dd id="keys">0.0/s</dd></div>
+        <div><dt>idle</dt><dd id="idle">0.0s</dd></div>
+        <div><dt>hour</dt><dd id="hour">--</dd></div>
+      </dl>
+      <p class="hud-foot" id="a11y" hidden>static glyph · reduced motion</p>
+    </aside>
+
+    <footer class="webring">
+      <a href="https://fun-toys-alpha.vercel.app">a Fun Toy</a>
+      <span class="dot">·</span>
+      <a href="https://jigmoji.vercel.app">prev</a>
+      <a href="https://pixel-penance.vercel.app">next</a>
+    </footer>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

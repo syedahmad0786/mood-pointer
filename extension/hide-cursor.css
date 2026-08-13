@@ -1,0 +1,5 @@
+html.mood-pointer-hide-cursor,
+html.mood-pointer-hide-cursor body,
+html.mood-pointer-hide-cursor * {
+  cursor: none !important;
+}

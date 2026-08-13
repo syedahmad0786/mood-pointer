@@ -1,0 +1,86 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  width: 248px;
+  padding: 12px;
+  background: #12141a;
+  color: #c5c8d0;
+  font-family: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+}
+
+.kicker {
+  margin: 0;
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  color: #b8f0c8;
+}
+
+h1 {
+  margin: 4px 0 6px;
+  font-family: Outfit, "Segoe UI", sans-serif;
+  font-size: 18px;
+  font-weight: 650;
+  color: #eef1f4;
+}
+
+.lede,
+.foot {
+  margin: 0 0 10px;
+  font-size: 10px;
+  line-height: 1.45;
+  color: #8b909c;
+}
+
+.moods {
+  display: grid;
+  gap: 4px;
+  margin-bottom: 10px;
+}
+
+button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 7px 10px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  background: transparent;
+  color: #c5c8d0;
+  font-family: inherit;
+  font-size: 12px;
+  text-align: left;
+  cursor: pointer;
+}
+
+button:hover {
+  border-color: #2a2e38;
+  background: #171a22;
+}
+
+button.on {
+  border-color: #b8f0c8;
+  color: #b8f0c8;
+  background: #152018;
+}
+
+.swatch {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #8b909c;
+}
+
+.swatch.auto {
+  background: conic-gradient(#d5ddd0, #ff8fab, #5ce1ff, #ff4a1a, #2f7df6, #6eb5ff, #d5ddd0);
+}
+
+.swatch.anxious { background: #d5ddd0; }
+.swatch.tender { background: #ff8fab; }
+.swatch.nocturnal { background: #5ce1ff; }
+.swatch.feral { background: #ff4a1a; }
+.swatch.corporate { background: #2f7df6; }
+.swatch.rainy { background: #6eb5ff; }
+
+.foot { margin: 0; }
