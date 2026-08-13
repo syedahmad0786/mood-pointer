@@ -1,3 +1,5 @@
+@import "./kit/overlays.css";
+@import "./kit/tokens.css";
 :root {
   --charcoal: #12141a;
   --phosphor: #b8f0c8;
@@ -99,6 +101,9 @@ html.mood-pointer-on * {
 }
 
 .panel {
+  --rx: 0deg;
+  --ry: 0deg;
+  --z: 0px;
   position: relative;
   z-index: 2;
   width: min(540px, calc(100vw - 320px));
@@ -106,10 +111,18 @@ html.mood-pointer-on * {
   background: linear-gradient(180deg, #1a1d26 0%, var(--charcoal) 52px, var(--charcoal) 100%);
   border: 1px solid var(--line);
   border-radius: 18px;
+  transform: rotateX(var(--rx)) rotateY(var(--ry)) translateZ(var(--z));
+  transform-style: preserve-3d;
   box-shadow:
     0 0 0 1px #07080c,
     0 28px 70px rgba(0, 0, 0, 0.5),
     inset 0 1px 0 rgba(197, 200, 208, 0.16);
+}
+
+.mark {
+  width: 22px;
+  height: 22px;
+  border-radius: 5px;
 }
 
 .titlebar {
@@ -422,7 +435,6 @@ h1 {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  html {
-    transition: none;
-  }
+  html { transition: none; }
+  .panel { transform: none !important; }
 }

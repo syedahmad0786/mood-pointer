@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img">
+  <rect width="1200" height="630" fill="#12141a"/>
+  <rect x="48" y="48" width="1104" height="534" fill="none" stroke="#b8f0c8" stroke-width="2" opacity="0.55"/>
+  <text x="80" y="140" fill="#b8f0c8" font-family="Georgia, serif" font-size="28" letter-spacing="8">FT–015</text>
+  <text x="80" y="280" fill="#e8e6e0" font-family="Georgia, serif" font-size="86">Mood Pointer</text>
+  <text x="80" y="360" fill="#e8e6e0" font-family="Georgia, serif" font-size="32" opacity="0.7">The cursor is the character</text>
+  <text x="80" y="540" fill="#b8f0c8" font-family="ui-monospace, monospace" font-size="22">a Fun Toy</text>
+</svg>

@@ -1,4 +1,6 @@
 import "./style.css";
+import { animate } from "motion";
+import { bindTilt, reducedMotion } from "./studio";
 import {
   mountMoodPointer,
   parseMoodFromUrl,
@@ -63,3 +65,8 @@ document.querySelectorAll<HTMLButtonElement>("[data-mood]").forEach((btn) => {
 paintMood(pointer.getStats());
 paintMeters();
 setInterval(paintMeters, 120);
+bindTilt(document.querySelector(".panel"), 7, 16);
+bindTilt(document.querySelector(".hud"), 6, 12);
+if (!reducedMotion()) {
+  animate(".panel", { opacity: [0, 1], y: [16, 0] }, { duration: 0.55 });
+}
